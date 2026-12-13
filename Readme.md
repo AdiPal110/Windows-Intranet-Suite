@@ -49,7 +49,7 @@ A lightweight, fully offline intranet setup for Windows using:
 - **Navidrome** – Music streaming from your own collection
 - **Komga** – Manga/Comic reader server
 - **LibreTranslate** – Offline translation server
-- **MiniSIPServer + Linphone** – VoIP calling and messaging
+- **MiniSIPServer + Linphone + Briar** – VoIP calling and messaging
 - **Python chatbot (Qwen 2.5:0.5B)** – AI assistant
 - **Samba/FTP/Explorer** – File sharing
 
